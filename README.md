@@ -56,7 +56,6 @@ jupyter notebook Main.ipynb
 |---|---|
 | `Main.ipynb` | Целият код с резултатите от изпълнението |
 | `Documentation.pdf` | Подробна документация |
-| `Documentation.typ` | Изходен код на документацията на Typst |
 | `Data`, `Data.zip` | Данните и оригиналният им архив |
 | `Figures` | Графики |
 | `Requirements.txt` | Необходими библиотеки |
