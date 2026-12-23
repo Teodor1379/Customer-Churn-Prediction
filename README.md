@@ -31,9 +31,9 @@
 
 Моделът открива 18 от 22 отказа, а сред посочените от него клиенти отказите са 56%.
 
-![roc_curves](Figures/roc_curves.png)
+![roc_curves](Figures/Images_009.png)
 
-![churn_rate_by_feature](Figures/churn_rate_by_feature.png)
+![churn_rate_by_feature](Figures/Images_003.png)
 
 ## Ограничения
 
