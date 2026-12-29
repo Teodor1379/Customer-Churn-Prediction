@@ -1,0 +1,34 @@
+{
+    "feature": "Num_Sites",
+    "threshold": 9.500000003013218,
+    "samples": 765,
+    "rate": 0.4999999999999982,
+    "left": {
+        "feature": "Years",
+        "threshold": 5.0849999960286425,
+        "samples": 541,
+        "rate": 0.19427128444731717,
+        "left": {
+            "samples": 257,
+            "rate": 0.019069001646460144
+        },
+        "right": {
+            "samples": 284,
+            "rate": 0.3147751605995721
+        }
+    },
+    "right": {
+        "feature": "Num_Sites",
+        "threshold": 10.499999989036585,
+        "samples": 224,
+        "rate": 0.8090235391311854,
+        "left": {
+            "samples": 115,
+            "rate": 0.647463851273812
+        },
+        "right": {
+            "samples": 109,
+            "rate": 0.9064031620553359
+        }
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "year_rate_min": 0.10526315789473684,
+    "year_rate_max": 0.2413793103448276,
+    "year_min": 2006,
+    "year_max": 2016,
+    "years_onboard_corr": -0.10680490403385247,
+    "states": 62,
+    "state_median_count": 9.5,
+    "state_max_count": 29,
+    "unique_names": 630,
+    "unique_companies": 621
+}

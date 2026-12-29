@@ -1,0 +1,23 @@
+{
+    "features": [
+        "Age",
+        "Total_Purchase",
+        "Account_Manager",
+        "Years",
+        "Num_Sites"
+    ],
+    "means": {
+        "Age": 41.803174603174604,
+        "Total_Purchase": 10057.580396825397,
+        "Account_Manager": 0.4857142857142857,
+        "Years": 5.301333333333334,
+        "Num_Sites": 8.592063492063492
+    },
+    "scales": {
+        "Age": 6.030293058080936,
+        "Total_Purchase": 2425.1250832084243,
+        "Account_Manager": 0.49979587670102577,
+        "Years": 1.2444425538534392,
+        "Num_Sites": 1.7539797457068056
+    }
+}
